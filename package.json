@@ -1,10 +1,22 @@
 {
   "name": "thelastcandle-landing",
   "version": "1.0.0",
+  "type": "module",
   "scripts": {
+    "build": "npm run eleventy",
+    "clean": "npx rimraf dist/",
+    "deploy": "npx rimraf dist-deploy && npm run eleventy -- --output=dist-deploy",
+    "eleventy": "npx @11ty/eleventy",
+    "prettier": "prettier --write src/",
+    "serve": "npm run eleventy -- --serve",
+    "start": "npm run serve"
   },
   "author": "Owen Anderson",
   "license": "MIT",
   "description": "The Last Candle Landing Page",
-  "public": false
+  "public": false,
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.2",
+    "prettier": "3.6.2"
+  }
 }
