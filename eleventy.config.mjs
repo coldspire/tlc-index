@@ -1,11 +1,11 @@
-import { inspect } from "node:util";
+import {inspect} from "node:util";
 
-export default async function(eleventyConfig) {
+export default async function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("styles");
     eleventyConfig.addPassthroughCopy("fonts");
 
     eleventyConfig.addFilter("keys", obj => Object.keys(obj).sort());
-    eleventyConfig.addFilter("inspect", obj => inspect(obj, { sorted: true, depth: null }));
+    eleventyConfig.addFilter("inspect", obj => inspect(obj, {sorted: true, depth: null}));
 
     return {
         dir: {
