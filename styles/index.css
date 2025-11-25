@@ -1,9 +1,8 @@
 @layer reset, defaults, typography, utilities;
 
-@import url('./reset.css') layer(reset);
-@import url('./typography.css') layer(typography);
-@import url('./utilities.css') layer(utilities);
+@import url("./reset.css") layer(reset);
+@import url("./typography.css") layer(typography);
+@import url("./utilities.css") layer(utilities);
 
 @layer defaults {
-
 }
