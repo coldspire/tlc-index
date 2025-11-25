@@ -1,0 +1,10 @@
+{
+  "name": "thelastcandle-landing",
+  "version": "1.0.0",
+  "scripts": {
+  },
+  "author": "Owen Anderson",
+  "license": "MIT",
+  "description": "The Last Candle Landing Page",
+  "public": false
+}
