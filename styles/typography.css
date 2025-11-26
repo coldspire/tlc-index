@@ -48,6 +48,11 @@ h1 {
 }
 
 h2 {
+  font-size: var(--type-step-2);
+  text-transform: uppercase;
+}
+
+h3 {
   font-size: var(--type-step-1);
   text-transform: uppercase;
 }
