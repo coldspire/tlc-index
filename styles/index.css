@@ -5,6 +5,11 @@
 @import url("./utilities.css") layer(utilities);
 
 @layer defaults {
+  body {
+    --body-spacing: 1.5rem;
+    margin-block-start: var(--body-spacing);
+    margin-inline: var(--body-spacing);
+  }
   section {
     margin-block-end: 1.5rem;
   }
