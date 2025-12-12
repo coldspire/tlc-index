@@ -1,0 +1,22 @@
+.text--fancy {
+  & > span {
+    display: inline-block;
+
+    background-clip: text;
+    color: transparent;
+    background-image: url("/images/title-anim.gif");
+    background-repeat: repeat;
+
+    animation: slide 20s linear infinite;
+  }
+}
+
+@keyframes slide {
+  from {
+    background-position: right top;
+  }
+
+  to {
+    background-position: left bottom;
+  }
+}
