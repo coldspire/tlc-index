@@ -1,22 +1,18 @@
 .text--fancy {
-  & > span {
-    display: inline-block;
+  background-clip: text;
+  color: transparent;
+  background-image: url("/images/title-anim.gif");
+  background-repeat: repeat;
 
-    background-clip: text;
-    color: transparent;
-    background-image: url("/images/title-anim.gif");
-    background-repeat: repeat;
-
-    animation: slide 20s linear infinite;
-  }
+  animation: slide 120s linear infinite;
 }
 
 @keyframes slide {
   from {
-    background-position: right top;
+    background-position: left;
   }
 
   to {
-    background-position: left bottom;
+    background-position: right;
   }
 }
