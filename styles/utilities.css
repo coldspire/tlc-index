@@ -1,18 +1,31 @@
-.text--fancy {
-  background-clip: text;
-  color: transparent;
-  background-image: url("/images/title-anim.gif");
-  background-repeat: repeat;
+.grid--layered {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
 
-  animation: slide 120s linear infinite;
+  > * {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  :first-child {
+    z-index: 2;
+  }
 }
 
-@keyframes slide {
-  from {
-    background-position: left;
-  }
+.text--fancy {
+  color: transparent;
+  background-clip: text;
+  background-image: url("/images/scribble-anim.gif");
+  background-size: contain;
+  background-repeat: repeat;
+}
 
-  to {
-    background-position: right;
-  }
+.text--fancy__shadow {
+  text-shadow:
+    0 0 3px black,
+    0 0 3px black,
+    0 0 3px black,
+    0 0 9px #666
 }
