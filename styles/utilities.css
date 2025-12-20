@@ -13,11 +13,3 @@
     z-index: 2;
   }
 }
-
-.text--fancy__shadow {
-  text-shadow:
-    0 0 3px black,
-    0 0 3px black,
-    0 0 3px black,
-    0 0 9px #666
-}
