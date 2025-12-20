@@ -1,0 +1,29 @@
+:root {
+  --scribble-cycle-starting-bg: url('/images/title/01.webp')
+}
+
+@keyframes scribble-cycle {
+  from {
+    background-image: var(--scribble-cycle-starting-bg);
+  }
+
+  20% {
+    background-image: url('/images/title/02.webp');
+  }
+
+  40% {
+    background-image: url('/images/title/05.webp');
+  }
+
+  60% {
+    background-image: url('/images/title/03.webp');
+  }
+
+  80% {
+    background-image: url('/images/title/04.webp');
+  }
+
+  to {
+    background-image: var(--scribble-cycle-starting-bg);
+  }
+}

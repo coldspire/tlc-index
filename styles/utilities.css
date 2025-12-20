@@ -14,14 +14,6 @@
   }
 }
 
-.text--fancy {
-  color: transparent;
-  background-clip: text;
-  background-image: url("/images/scribble-anim.gif");
-  background-size: contain;
-  background-repeat: repeat;
-}
-
 .text--fancy__shadow {
   text-shadow:
     0 0 3px black,
