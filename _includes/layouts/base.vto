@@ -10,11 +10,16 @@
     <title>The Last Candle{{ if title }} - {{ title }}{{ /if }}</title>
   </head>
   <body>
-    <h1>The Last Candle</h1>
+    <h1 class="page-title">
+       <span class="page-title__text">The Last Candle</span>
+       <span aria-hidden="true" class="page-title__asterisk">
+           <span>*</span>
+       </span>
+    </h1>
     {{ if title }}<h2>{{ title }}</h2>{{ /if }}
     <main>
         {{ content }}
     </main>
-    {{ if !isIndex }}<a href="/">Return to index</a>{{ /if }}<footer>
+    <footer>{{ if !isIndex }}<a href="/">Return to index</a>{{ /if }}</footer>
   </body>
 </html>
