@@ -1,11 +1,11 @@
-@layer reset, defaults, typography, animations, utilities;
+@layer reset, typography, index, animations, utilities;
 
 @import url("./reset.css") layer(reset);
 @import url("./typography.css") layer(typography);
 @import url("./animations.css") layer(animations);
 @import url("./utilities.css") layer(utilities);
 
-@layer defaults {
+@layer  {
   body {
     --body-margin: 1.5rem;
     --body-margin-2x: calc(var(--body-margin) * 2);
@@ -34,6 +34,8 @@
     --number-title-bgs: 2;
     --seconds-per-title-bg: 10s;
     position: relative;
+
+    margin-bottom: 1rem;
   }
 
   .page-title__text {
