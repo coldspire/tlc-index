@@ -33,13 +33,41 @@
   .page-title {
     --number-title-bgs: 2;
     --seconds-per-title-bg: 10s;
+    position: relative;
+  }
 
+  .page-title__text {
     color: transparent;
     background-clip: text;
     background-size: contain;
     background-repeat: repeat;
     animation: scribble-cycle
-      calc(var(--number-title-bgs) * var(--seconds-per-title-bg)) linear
-      infinite;
+    calc(var(--number-title-bgs) * var(--seconds-per-title-bg)) linear
+    infinite;
+  }
+
+  .page-title__asterisk {
+    font-size: 2em;
+
+    position: absolute;
+    left: 1.25ch;
+    top: -0.25ch;
+    width: 1ch;
+    height: 1ch;
+
+    z-index: -1;
+
+    color: #F3F3F3;
+
+    animation: spin 90s linear infinite;
+
+    /* Removes the space from line-height calculation */
+    ::before {
+      content: '';
+      display: block;
+      height: 0;
+      width: 0;
+      margin-top: calc((1 - var(--line-height)) * 0.5em);
+    }
   }
 }

@@ -23,9 +23,13 @@
   --type-step-4: clamp(2.592rem, 0.6606rem + 7.9236cqi, 7.5938rem);
 }
 
+:root {
+  --line-height: 1.25;
+}
+
 html {
   font:
-    var(--type-step-1) / 1.25 "Inter",
+    var(--type-step-1) / var(--line-height) "Inter",
     Calibri,
     Arial,
     sans-serif;
